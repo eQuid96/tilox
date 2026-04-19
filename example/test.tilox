@@ -1,0 +1,6 @@
+var myNumber = 10;
+var myFloat = 0.123456789;
+// this is a code comment
+var myVar = "Hello world";
+
+print "Hello from Tilox";
